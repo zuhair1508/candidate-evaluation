@@ -1,0 +1,5 @@
+#Ignore virtual environments
+.env
+
+#Ignore files
+evaluation-ecr_accessKeys.csv
